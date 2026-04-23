@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Mis XV Años | Geimylú</title>
+    
+    <!-- ==========================================
+         METADATOS PARA COMPARTIR EN WHATSAPP 
+         ========================================== -->
+    <meta name="description" content="Te invito a una cena íntima para celebrar juntos mis quince años. ¡Acompáñame!">
+    <meta name="author" content="Geimylú">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Mis XV Años | Geimylú ✨">
+    <meta property="og:description" content="Hay momentos que se disfrutan mejor rodeados de las personas más importantes. Confirma tu asistencia aquí.">
+    <meta property="og:url" content="https://geimylu.github.io/XV-Geimylu/">
+    <meta property="og:image" content="https://geimylu.github.io/XV-Geimylu/miniatura.jpg">
+    <meta property="og:site_name" content="Invitación XV Años">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Great+Vibes&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Lluvia de pétalos distribuida (JS) -->
+    <div id="petals-container"></div>
+
+    <div class="container">
+        
+        <!-- Auras de Acuarela -->
+        <div class="ambient-orb orb-pink"></div>
+        <div class="ambient-orb orb-lilac"></div>
+
+        <!-- Brillitos mágicos -->
+        <i class="fa-solid fa-sparkles sparkle silver" style="top: 8%; left: 10%; font-size: 1.5rem;"></i>
+        <i class="fa-solid fa-star sparkle soft-pink" style="top: 25%; right: 15%; font-size: 1rem; animation-delay: 1s;"></i>
+        <i class="fa-solid fa-gem sparkle soft-purple" style="top: 48%; left: 8%; font-size: 1.2rem; animation-delay: 0.5s;"></i>
+        <i class="fa-regular fa-star sparkle silver" style="top: 75%; right: 12%; font-size: 1.3rem; animation-delay: 1.5s;"></i>
+
+        <!-- 1. HERO -->
+        <section class="hero">
+            <!-- Botón de Música (Ahora arriba) -->
+            <div class="play-btn-top animate-fade-down" id="playBtnWrapper">
+                <button class="play-btn" id="playBtn">
+                    <i class="fa-solid fa-music" id="playIcon"></i>
+                </button>
+                <span class="play-subtext">DALE PLAY</span>
+            </div>
+
+            <i class="fa-solid fa-martini-glass-citrus hero-icon animate-fade-down delay-1"></i>
+            <p class="animate-fade-down delay-2" style="font-size: 0.7rem; letter-spacing: 4px; text-transform: uppercase; color: var(--text-light);">Una noche íntima y especial</p>
+            
+            <h2 class="sub-title animate-fade-down delay-3" style="margin-top: 15px; margin-bottom: 0;">Mis XV Años</h2>
+            <h1 class="hero-name animate-zoom-in delay-4">Geimylú</h1>
+            <p class="animate-fade-up delay-5" style="font-family: var(--font-title); font-size: 1.1rem; letter-spacing: 2px; color: var(--text-dark); font-weight: bold;">02 · MAYO · 2026</p>
+            
+            <!-- Flecha "Desliza" (Abajo) -->
+            <div class="scroll-down-wrapper animate-fade-up delay-5" id="scrollBtn">
+                <i class="fa-solid fa-chevron-down scroll-arrow"></i>
+                <span class="scroll-text">DESLIZA</span>
+            </div>
+        </section>
+
+        <!-- 2. INVITACIÓN TIPO SOBRE -->
+        <section class="envelope-section fade-in">
+            <div class="envelope-back"></div>
+            <div class="wax-seal">G</div>
+            
+            <div class="invitation-card">
+                <div class="card-inner-border">
+                    <p style="font-style: italic; position: relative; z-index: 2;">"Hay momentos que se disfrutan mejor rodeados de las personas más importantes. Te invito a una cena íntima para celebrar juntos mis quince años."</p>
+                    
+                    <div class="date-block">
+                        <div>SÁBADO</div>
+                        <div class="day">02</div>
+                        <div><span class="month">MAYO</span><br><span style="font-size:0.8rem; color: var(--text-light);">2026</span></div>
+                    </div>
+
+                    <p style="font-size: 0.75rem; margin-top: 20px; text-transform: uppercase; letter-spacing: 1px;">Con la bendición de Dios y mis padres:</p>
+                    <h3 class="parents-names">Luis Duarte<br><span style="font-size: 1.2rem; font-family: var(--font-body); color: var(--silver-mid);">— & —</span><br>Geimy Camargo</h3>
+                    
+                    <p style="font-size: 0.65rem; color: var(--text-light); margin-top: 35px; letter-spacing: 2px; text-transform: uppercase;">La celebración comienza en</p>
+                    
+                    <!-- Contador -->
+                    <div class="countdown" id="countdown">
+                        <div class="time-box"><b id="days">00</b><span>DÍAS</span></div>
+                        <div class="time-box"><b id="hours">00</b><span>HRS</span></div>
+                        <div class="time-box"><b id="minutes">00</b><span>MIN</span></div>
+                        <div class="time-box"><b id="seconds">00</b><span>SEG</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. LUGAR -->
+        <section class="location-section fade-in">
+            <h2 class="sub-title">Lugar del Evento</h2>
+            <h1 class="script-title">Dinner Party</h1>
+            
+            <img src="okami.jpg" alt="Restaurante Okami Huancayo" class="framed-img">
+
+            <h3 style="font-family: var(--font-title); font-size: 1.8rem; color: var(--celeste-dark); margin-top: 20px; letter-spacing: 2px;">OKAMI</h3>
+            <p style="font-size: 0.8rem; letter-spacing: 1px; color: var(--text-light); text-transform: uppercase; margin-bottom: 5px;">Tercer Piso</p>
+            <p style="font-size: 0.75rem; color: var(--text-dark); margin-bottom: 15px;">Pje. San Antonio 179<br>Huancayo 12001, Perú</p>
+            
+            <div class="time-badge">5:30 PM</div>
+            <p style="font-size: 0.75rem; margin-bottom: 25px; font-style: italic;">Llegada puntual requerida para sesión fotográfica.</p>
+            
+            <a href="https://maps.app.goo.gl/6dxmVRCaWF5M4ukz6?g_st=aw" target="_blank" class="btn-pill btn-silver">
+                <i class="fa-solid fa-location-dot" style="margin-right: 8px;"></i> CÓMO LLEGAR
+            </a>
+        </section>
+
+        <!-- 4. DRESS CODE (SUTIL Y AMABLE) -->
+        <section class="dress-code-section fade-in">
+            <h2 class="script-title" style="font-size: 3.5rem;">Dress Code</h2>
+            <h3 class="sub-title" style="margin-top: 10px;">Estilo Sport Elegante</h3>
+            
+            <p style="margin-top: 15px; font-size: 0.9rem;">Para mantener la armonía visual de esta velada, sugerimos con mucho cariño acompañarnos vistiendo en los tonos:</p>
+            
+            <!-- Nuevos colores: Blanco, Negro o Plateado -->
+            <div class="color-rule">BLANCO, NEGRO O PLATEADO</div>
+            <p style="margin-top: 20px; font-size: 0.75rem; font-style: italic; color: var(--text-light);">Sugerencia: Puedes complementar tu atuendo con hermosos accesorios plateados.</p>
+        </section>
+
+        <!-- 5. REGALOS -->
+        <section class="gift-section fade-in">
+            <h2 class="script-title" style="font-size: 3.5rem;">Detalles</h2>
+            <p style="margin-top: 15px; font-size: 0.9rem; line-height: 1.8;">Si nace de su corazón tener un detalle conmigo, aquí les dejo estas opciones. ¡Cualquier gesto será recibido con muchísimo cariño!</p>
+            
+            <div class="gift-icons">
+                <div class="g-icon-box">
+                    <i class="fa-solid fa-gift glow-icon"></i>
+                    <span>REGALO FÍSICO</span>
+                </div>
+                <div class="g-icon-box">
+                    <i class="fa-solid fa-envelope-open-text glow-icon"></i>
+                    <span>SOBRE FÍSICO</span>
+                </div>
+                <div class="g-icon-box">
+                    <i class="fa-solid fa-qrcode glow-icon"></i>
+                    <span>CÓDIGO QR</span>
+                </div>
+            </div>
+            
+            <p style="font-size: 0.75rem; letter-spacing: 1px;">(Las opciones estarán disponibles en la recepción).</p>
+        </section>
+
+        <!-- 6. PLAYLIST (¡DE VUELTA!) -->
+        <section class="playlist-section fade-in">
+            <i class="fa-solid fa-compact-disc spin-icon" style="font-size: 3.5rem; color: var(--silver-dark); margin-bottom: 25px;"></i>
+            <h2 class="script-title" style="font-size: 3.2rem;">Nuestra Playlist</h2>
+            <p style="margin-bottom: 35px; max-width: 80%; margin-left: auto; margin-right: auto;">¡Ayúdame a armar el ambiente de la noche! Sugiere esa canción que no nos puede faltar para celebrar.</p>
+            
+            <a href="https://open.spotify.com/playlist/0hsZVBKuhPYWEB2abKs4K3?si=c2ff904b344f4672" target="_blank" class="btn-pill btn-celeste spaced-btn">
+                <i class="fa-brands fa-spotify" style="margin-right: 5px;"></i> SUGERIR CANCIÓN
+            </a>
+        </section>
+
+        <!-- 7. CONFIRMACIÓN -->
+        <section class="rsvp-section fade-in">
+            <h2 class="script-title" style="font-size: 3.5rem;">Asistencia</h2>
+            <p style="margin-top: 15px; margin-bottom: 35px; max-width: 80%; margin-left: auto; margin-right: auto; font-size: 0.9rem;">Espero contar con tu presencia en esta noche tan especial. Por favor, confirma si podrás acompañarnos.</p>
+            
+            <a href="https://forms.gle/gGpwrzQq7Q9Zw5Mi6" target="_blank" class="btn-pill btn-silver spaced-btn">CONFIRMAR AQUÍ</a>
+        </section>
+
+        <!-- 8. GALERÍA DE FOTOS (¡DE VUELTA Y AL FINAL!) -->
+        <section class="footer-section fade-in">
+            <i class="fa-solid fa-camera-retro icon-accent glow-icon" style="margin-bottom: 20px;"></i>
+            <h2 class="script-title" style="font-size: 3.5rem;">Recuerdos</h2>
+            <p style="margin-bottom: 35px; max-width: 85%; margin-left: auto; margin-right: auto;">¡Quiero recordar esta noche a través de sus ojos! Sube tus fotos y videos a nuestra carpeta compartida durante el evento.</p>
+            
+            <a href="https://photos.app.goo.gl/MHz139Dv7ykRAdc3A" target="_blank" class="btn-pill btn-celeste spaced-btn">COMPARTIR FOTOS</a>
+            
+            <!-- Cierre de invitación -->
+            <h1 class="outro-text">¡Te Esperamos!</h1>
+            <div style="font-size: 1.5rem; color: var(--silver-mid); margin-top: 40px; letter-spacing: 10px;">✦ ✦ ✦</div>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
